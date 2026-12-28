@@ -1,0 +1,35 @@
+.app-layout {
+  min-height: 100svh;
+}
+
+.side-menu {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow-y: auto;
+  /* Drawn as a shadow so the line doesn't take 1px from the menu items. */
+  box-shadow: inset -1px 0 var(--ant-color-split);
+}
+
+.side-menu-brand {
+  padding: 20px 28px 16px;
+  color: var(--ant-color-text);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.page {
+  min-width: 0;
+  padding: 24px 32px;
+}
+
+/* Show keyboard focus on the whole item; antd clips the outline on the link. */
+.side-menu .ant-menu-item:has(a:focus-visible) {
+  outline: 2px solid var(--ant-color-primary);
+  outline-offset: -2px;
+}
+
+.side-menu .ant-menu-item a:focus-visible {
+  outline: none;
+}

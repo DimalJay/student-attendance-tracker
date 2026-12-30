@@ -23,5 +23,27 @@ export const theme: ThemeConfig = {
       lineHeightHeading1: 32 / 24,
       titleMarginBottom: 0,
     },
+    Table: {
+      headerBg: '#ffffff',
+      headerColor: '#1f1f1f',
+      headerSplitColor: 'transparent',
+      borderColor: '#f0f0f0',
+      footerBg: '#ffffff',
+      footerColor: '#595959',
+      rowHoverBg: '#fafafa',
+      cellPaddingBlock: 14,
+      cellPaddingInline: 16,
+    },
+    Tag: {
+      defaultBg: '#f5f5f5',
+      defaultColor: '#1f1f1f',
+    },
+    Button: {
+      fontWeight: 500,
+    },
+    Input: {
+      activeBorderColor: '#0958d9',
+      hoverBorderColor: '#4096ff',
+    },
   },
 }

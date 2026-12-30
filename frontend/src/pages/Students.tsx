@@ -1,7 +1,7 @@
 import { Typography } from 'antd'
 
 function Students() {
-  return <Typography.Title>Student</Typography.Title>
+  return <Typography.Title>Students</Typography.Title>
 }
 
 export default Students

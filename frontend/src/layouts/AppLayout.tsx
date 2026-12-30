@@ -29,7 +29,7 @@ const menuItems: MenuProps['items'] = [
   {
     key: 'students',
     icon: <TeamOutlined />,
-    label: <NavLink to="/students">Student</NavLink>,
+    label: <NavLink to="/students">Students</NavLink>,
   },
   {
     key: 'enrollment',

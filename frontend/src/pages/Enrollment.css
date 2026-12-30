@@ -1,0 +1,88 @@
+.enrollment-page {
+  max-width: 984px;
+}
+
+.enrollment-course-field {
+  margin-top: 20px;
+}
+
+.enrollment-course-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ant-color-text);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.enrollment-course-select {
+  width: 320px;
+  max-width: 100%;
+}
+
+.enrollment-helper-text {
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.enrollment-transfer.ant-transfer {
+  width: 100%;
+}
+
+.enrollment-transfer .ant-transfer-section {
+  flex: 1 1 0;
+  width: auto;
+  max-width: 440px;
+  min-width: 260px;
+  height: 440px;
+}
+
+.enrollment-transfer .ant-transfer-list-header {
+  height: 44px;
+  padding-inline: 14px;
+}
+
+.enrollment-transfer .ant-transfer-list-header-title {
+  font-weight: 500;
+}
+
+.enrollment-transfer .ant-transfer-list-body-search-wrapper {
+  padding: 12px;
+}
+
+.enrollment-transfer .ant-transfer-list-search {
+  height: 38px;
+}
+
+.enrollment-transfer .ant-transfer-list-content-item {
+  min-height: 38px;
+  padding: 7px 14px;
+}
+
+.enrollment-transfer .ant-transfer-actions {
+  margin-inline: 12px;
+  gap: 6px;
+}
+
+.enrollment-transfer .ant-transfer-actions .ant-btn {
+  height: 28px;
+  padding-inline: 10px;
+}
+
+@media (max-width: 860px) {
+  .enrollment-transfer.ant-transfer {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .enrollment-transfer .ant-transfer-section {
+    max-width: 100%;
+    height: 340px;
+  }
+
+  .enrollment-transfer .ant-transfer-actions {
+    flex-direction: row;
+    margin-inline: 0;
+  }
+}

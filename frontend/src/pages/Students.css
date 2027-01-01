@@ -1,0 +1,62 @@
+.students-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.students-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.students-search {
+  max-width: 320px;
+}
+
+.students-table-card {
+  background: var(--ant-color-bg-container, #ffffff);
+  border: 1px solid var(--ant-color-split, #f0f0f0);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.students-table-card .ant-table-thead > tr > th {
+  font-weight: 600;
+}
+
+.students-table-card .ant-table-thead > tr > th::before {
+  display: none;
+}
+
+.students-table-card .ant-table-tbody > tr > td {
+  border-bottom-color: var(--ant-color-split, #f0f0f0);
+}
+
+.students-table-card .ant-table-footer {
+  background: var(--ant-color-bg-container, #ffffff);
+  border-top: 1px solid var(--ant-color-split, #f0f0f0);
+  padding: 14px 16px;
+  font-size: 13px;
+}
+
+.students-course-tag {
+  margin-inline-end: 0;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.students-enroll-link {
+  color: var(--ant-color-primary, #0958d9);
+  font-weight: 500;
+}
+
+.students-enroll-link:hover {
+  text-decoration: underline;
+}
+
+.students-actions {
+  white-space: nowrap;
+}

@@ -10,7 +10,7 @@ export const mockStudents: Student[] = [
   },
   {
     id: 'S1002',
-    name: 'Dinesh Kumar',
+    name: 'Dinesh Kumara',
     courses: ['CS101', 'CS205'],
     hasAttendanceRecords: true,
   },
